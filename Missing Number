@@ -1,0 +1,11 @@
+class Solution {
+    public int missingNumber(int[] nums) {
+        int sum = 0;//  ek box bnya jiska sum starting me 0 h,array me jo no. h unka sum krna 
+        for(int i = 0; i < nums.length; i++){
+            sum = sum + nums[i];
+        }
+        int n = nums.length;
+        int total = n * (n + 1)/2;
+        return total - sum;
+    }
+}
